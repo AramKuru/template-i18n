@@ -1,0 +1,13 @@
+{
+  "home": {
+    "title": "إنشاء تطبيق Next",
+    "description": "تم إنشاؤه بواسطة إنشاء تطبيق next",
+    "getStarted": "ابدأ بالتحرير",
+    "saveAndSee": "احفظ وشاهد تغييراتك فوراً.",
+    "deployNow": "انشر الآن",
+    "readDocs": "اقرأ وثائقنا",
+    "learn": "تعلم",
+    "examples": "أمثلة",
+    "goToNextJs": "اذهب إلى nextjs.org ←"
+  }
+}
